@@ -1,0 +1,19 @@
+[project]
+name = "goit-pythonweb-hw-04"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Dmytro Popovskyi",email = "popovskiy96@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14, <4"
+dependencies = [
+    "aiopath (>=0.7.7,<0.8.0)"
+]
+
+[tool.poetry]
+packages = [{include = "goit_pythonweb_hw_04", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
