@@ -6,9 +6,10 @@ authors = [
     {name = "Dmytro Popovskyi",email = "popovskiy96@gmail.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.14, <4"
+requires-python = ">=3.12, <3.14"
 dependencies = [
-    "aiopath (>=0.7.7,<0.8.0)"
+    "aiopath (>=0.7.7,<0.8.0)",
+    "aioshutil (>=1.6,<2.0)"
 ]
 
 [tool.poetry]
